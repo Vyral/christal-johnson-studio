@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   If you’re thinking of waiting until spring to buy, here are five reasons to
   act now.
+publish_as_a_podcast: true
+episode_description: >-
+  If you’re thinking of waiting until spring to buy, here are five reasons to
+  act now.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/5+Reasons+to+Move+Before+Spring.mp4
 pullquote: >-

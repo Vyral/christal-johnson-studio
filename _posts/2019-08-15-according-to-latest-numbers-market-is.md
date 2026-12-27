@@ -1,6 +1,8 @@
 ---
 youtube_code: 0_JHSOL0swY
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'According to the latest numbers, the market is pulling back on sellers, and now is a great time to be a buyer.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/What+the+Latest+Market+Numbers+Mean+for+Buyers+and+Sellers.mp4
 pullquote: If you’re a buyer, these numbers mean now is go time.
 enclosure_type: video/mp4

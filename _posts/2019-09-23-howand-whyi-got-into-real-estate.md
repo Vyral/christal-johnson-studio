@@ -1,6 +1,8 @@
 ---
 youtube_code: T2l0f16b3fA
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Why did I choose real estate? Let me share the story of how I got into real estate.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/Howand+WhyI+Got+Into+Real+Estate.mp4
 pullquote: At this point, it feels more like family.
 enclosure_type: video/mp4

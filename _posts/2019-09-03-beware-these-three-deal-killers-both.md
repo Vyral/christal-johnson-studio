@@ -1,6 +1,8 @@
 ---
 youtube_code: kbTq9WrUx_M
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Beware these three deal killers both before and during the home selling process.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/Avoid+These+3+Deal-Killing+Errors.mp4
 pullquote: 15% to 18% of home sales collapse after going under contract.
 enclosure_type: video/mp4

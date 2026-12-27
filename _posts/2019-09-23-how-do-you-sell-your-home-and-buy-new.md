@@ -1,6 +1,8 @@
 ---
 youtube_code: PTHNhJqfQDo
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'How do you sell your home and buy a new one at the same time? Find out today.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/3+Key+Points+to+Help+You+Buy+%26+Sell+at+the+Same+Time.mp4
 pullquote: Throughout the process, we may tell you some things you may not want to hear, but trust the process and remember that we only have your best interests at heart.
 enclosure_type: video/mp4

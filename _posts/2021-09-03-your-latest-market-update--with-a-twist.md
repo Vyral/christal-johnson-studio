@@ -6,6 +6,8 @@ tags:
   - Market Update
   - Real Estate
 excerpt: Here’s your latest market update plus a game where I donate to charity.
+publish_as_a_podcast: true
+episode_description: Here’s your latest market update plus a game where I donate to charity.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/AJTeamRealty+-what+is+good+in+the+hood.mp4
 pullquote: >-

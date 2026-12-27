@@ -1,6 +1,8 @@
 ---
 youtube_code: PewIFIf0hfo
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today I wanted to check in and let you all know what’s been going on lately with our team.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/The+Latest+Developments+on+the+AJ+Team.mp4
 pullquote: We’re excited to announce that the AJ Team won The Prince William County Best of Residential Agents Award.
 enclosure_type: video/mp4

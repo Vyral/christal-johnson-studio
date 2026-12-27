@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: Here’s what a couple of clients thought about their home-buying experience.
+publish_as_a_podcast: true
+episode_description: Here’s what a couple of clients thought about their home-buying experience.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/A+Couple+of+Recent+Clients+Share+Their+Story.mp4
 pullquote:

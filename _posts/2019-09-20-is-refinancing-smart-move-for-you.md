@@ -1,6 +1,8 @@
 ---
 youtube_code: uCxiohjXpZo
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Are you considering refinancing your mortgage? Here are a few things you’ll need to take into account first.'
 enclosure: https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/Is+Refinancing+a+Smart+Move+for+You_.mp4
 pullquote: Now is a great time to refinance, pull out your equity, and make another investment.
 enclosure_type: video/mp4

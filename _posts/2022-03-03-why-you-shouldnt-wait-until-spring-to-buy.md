@@ -6,6 +6,8 @@ tags:
   - Home Buyer Tips
   - Real Estate
 excerpt: Here are five reasons why you shouldn’t wait until spring to buy a home.
+publish_as_a_podcast: true
+episode_description: Here are five reasons why you shouldn’t wait until spring to buy a home.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Christal+Johnson/Why+You+Shouldn%E2%80%99t+Wait+Until+Spring+To+Buy.mp4
 pullquote: This is one of the most complex real estate markets we’ve seen in a while.
